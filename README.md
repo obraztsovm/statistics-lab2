@@ -91,7 +91,7 @@ $$
 t_j = \frac{\hat{\beta}_j}{SE(\hat{\beta}_j)} \sim t_{n - k}.
 $$
 
-Проверка значимости модели в целом ($H_0: \beta_1 = \beta_2 = \beta_3 = 0$ против $H_1: \exists j \in \{1, 2, 3\}: \beta_j \ne 0$):
+Проверка значимости модели в целом ($H_0: \beta_1 = \beta_2 = \beta_3 = 0$ против $H_1: \exists j \in \lbrace 1, 2, 3 \rbrace: \beta_j \ne 0$):
 
 $$
 F = \frac{ESS / p}{RSS / (n - k)} \sim F_{p,\, n - k}.
@@ -111,8 +111,10 @@ $$
 Уравнение регрессии:
 
 $$
-\widehat{\text{body\_mass\_g}} = -6424.7647 + 4.1618 \cdot \text{bill\_length\_mm} + 20.0495 \cdot \text{bill\_depth\_mm} + 50.2692 \cdot \text{flipper\_length\_mm}.
+\hat{y} = -6424.7647 + 4.1618 \cdot x_1 + 20.0495 \cdot x_2 + 50.2692 \cdot x_3,
 $$
+
+где $\hat{y}$ — предсказанная масса тела (`body_mass_g`), $x_1$ — `bill_length_mm`, $x_2$ — `bill_depth_mm`, $x_3$ — `flipper_length_mm`.
 
 | Показатель | Значение |
 |---|---:|
